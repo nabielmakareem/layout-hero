@@ -1,1 +1,38 @@
+* {
+  box-sizing: border-box;
+}
 
+body {
+  max-width: 1152px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 2px solid #1f2937;
+  background-color: #e5e7eb;
+}
+
+.nav-group {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+
+.nav-group ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 16px;
+}
+
+.tombol {
+  background-color: #1f2937;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+}
