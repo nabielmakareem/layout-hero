@@ -36,3 +36,61 @@ nav {
   border: none;
   padding: 8px 16px;
 }
+
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  align-items: center;
+  border: 2px solid #1f2937;
+  background-color: #e5e7eb;
+}
+
+.hero-left,
+.hero-right {
+  flex: 1;
+  min-width: 280px;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero-left .label {
+  align-self: flex-start;
+}
+
+.hero-left h1,
+.hero-left p {
+  margin: 0;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+}
+
+.tombol-gelap {
+  background-color: #1f2937;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+}
+
+.tombol-garis {
+  background-color: transparent;
+  color: #1f2937;
+  border: 2px solid #1f2937;
+  padding: 8px 16px;
+}
+
+.gambar {
+  height: 320px;
+  background-color: #e5e7eb;
+  border: 2px solid #1f2937;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
